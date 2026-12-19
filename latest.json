@@ -1,13 +1,13 @@
 {
   "station": "Ustaritz",
-  "updated": "2026-12-19T01:40:25.297567+01:00",
+  "updated": "2026-12-19T07:25:18.850641+01:00",
   "current": {
-    "temperature_c": 14.0,
-    "humidity_pct": 65.0,
-    "pressure_hpa": 989.0,
-    "wind_kmh": 7.6,
-    "wind_gust_kmh": 18.4,
-    "wind_direction_deg": 286.0,
+    "temperature_c": 15.4,
+    "humidity_pct": 60.0,
+    "pressure_hpa": 984.4,
+    "wind_kmh": 5.8,
+    "wind_gust_kmh": 16.6,
+    "wind_direction_deg": 167.0,
     "solar_w_m2": 0.0,
     "uv": 0.0,
     "rain_rate_mm_h": 0.0
@@ -15,10 +15,10 @@
   "rain": {
     "today_mm": 0.0,
     "last_6h_mm": 0.0,
-    "last_24h_mm": 4.3,
-    "last_48h_mm": 10.9,
+    "last_24h_mm": 3.0,
+    "last_48h_mm": 9.6,
     "last_72h_mm": 10.9,
-    "last_7d_mm": 16.5,
+    "last_7d_mm": 16.2,
     "last_rain": "2026-12-18T18:00:00+01:00"
   }
 }
